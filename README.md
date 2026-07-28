@@ -2,9 +2,63 @@
 
 # Awesome Tactile/Force-aware Robot Learning
 
+<p align="center">
+  Shilin Shan<sup>1,*,‡</sup>,
+  Chuhao Zhou<sup>1,*</sup>,
+  Ruize Wang<sup>1,*</sup>,
+  Xinyan Chen<sup>1,*</sup>,
+  Xiangyu Chen<sup>1,*</sup>,
+  Xinyu Zhou<sup>1,*</sup>,<br>
+  Boyu Ma<sup>1,*</sup>,
+  Yuxuan Hu<sup>1</sup>,
+  Jingliang Li<sup>1</sup>,
+  Yuxuan Hu<sup>1</sup>,
+  Geng Li<sup>1</sup>,
+  Guohao Chen<sup>1</sup>,
+  Tianrui Zhu<sup>1</sup>,
+  Zhe Li<sup>1</sup>,<br>
+  Yanjie Ze<sup>2</sup>,
+  Haoran Geng<sup>3</sup>,
+  Zhiyang Dou<sup>7</sup>,
+  Yuejiang Liu<sup>2</sup>,
+  Jianshu Zhou<sup>11</sup>,
+  Jiachen Li<sup>12</sup>,
+  Paul Liang<sup>7</sup>,<br>
+  Tatsuya Harada<sup>9</sup>,
+  Robert Katzschmann<sup>6</sup>,
+  Na Li<sup>4</sup>,
+  Harold Soh<sup>11</sup>,
+  Edward Johns<sup>8</sup>,
+  Danica Kragic<sup>5</sup>,<br>
+  Jan Peters<sup>10</sup>,
+  Wojciech Matusik<sup>7</sup>,
+  Masayoshi Tomizuka<sup>3</sup>,
+  Jitendra Malik<sup>3</sup>,
+  Jianfei Yang<sup>1,†</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup>Nanyang Technological University,
+  <sup>2</sup>Stanford University,
+  <sup>3</sup>University of California, Berkeley,
+  <sup>4</sup>Harvard University,<br>
+  <sup>5</sup>KTH Royal Institute of Technology,
+  <sup>6</sup>ETH Zurich,
+  <sup>7</sup>Massachusetts Institute of Technology,<br>
+  <sup>8</sup>Imperial College London,
+  <sup>9</sup>The University of Tokyo,
+  <sup>10</sup>Technical University of Darmstadt,<br>
+  <sup>11</sup>National University of Singapore,
+  <sup>12</sup>Georgia Institute of Technology<br>
+  <sup>*</sup>Equal Contribution,
+  <sup>‡</sup>Project Lead,
+  <sup>†</sup>Corresponding Author
+</p>
+
 </div>
 
-This repository accompanies our survey **A Survey of Tactile/Force-aware Robot Learning: From Multimodal Fusion to Multi-phase Policy Learning**. Papers are grouped by each method's **primary model structure** from the survey architecture table. Each paper appears once; multimodal and multi-phase attributes are summarized under the entry.
+This repository accompanies our survey **Learning Physical Interaction: A Survey of
+Tactile- and Force-aware Robot Learning**. Papers are grouped by each method's **primary model structure** from the survey architecture table. Each paper appears once; multimodal and multi-phase attributes are summarized under the entry.
 
 ## Table of Contents
 
