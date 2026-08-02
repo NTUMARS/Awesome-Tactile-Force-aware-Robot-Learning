@@ -10,28 +10,29 @@
   Xiangyu Chen<sup>1,*</sup>,
   Xinyu Zhou<sup>1,*</sup>,<br>
   Boyu Ma<sup>1,*</sup>,
-  Yuxuan Hu<sup>1</sup>,
+  Iris Yuxuan Hu<sup>1</sup>,
   Jingliang Li<sup>1</sup>,
-  Yuxuan Hu<sup>1</sup>,
+  Celeste Yuxuan Hu<sup>1</sup>,
   Geng Li<sup>1</sup>,
   Guohao Chen<sup>1</sup>,
   Tianrui Zhu<sup>1</sup>,
   Zhe Li<sup>1</sup>,<br>
   Yanjie Ze<sup>2</sup>,
   Haoran Geng<sup>3</sup>,
-  Zhiyang Dou<sup>7</sup>,
+  Zhiyang Dou<sup>4</sup>,
+  Jianxin Bi<sup>5</sup>,
   Yuejiang Liu<sup>2</sup>,
-  Jianshu Zhou<sup>11</sup>,
-  Jiachen Li<sup>12</sup>,
-  Paul Liang<sup>7</sup>,<br>
-  Tatsuya Harada<sup>9</sup>,
-  Robert Katzschmann<sup>6</sup>,
-  Na Li<sup>4</sup>,
-  Harold Soh<sup>11</sup>,
-  Edward Johns<sup>8</sup>,
-  Danica Kragic<sup>5</sup>,<br>
-  Jan Peters<sup>10</sup>,
-  Wojciech Matusik<sup>7</sup>,
+  Jianshu Zhou<sup>5</sup>,
+  Jiachen Li<sup>6</sup>,<br>
+  Paul Liang<sup>4</sup>,
+  Tatsuya Harada<sup>7</sup>,
+  Robert Katzschmann<sup>8</sup>,
+  Harold Soh<sup>5</sup>,
+  Na Li<sup>9</sup>,
+  Edward Johns<sup>10</sup>,<br>
+  Danica Kragic<sup>11</sup>,
+  Jan Peters<sup>12</sup>,
+  Wojciech Matusik<sup>4</sup>,
   Masayoshi Tomizuka<sup>3</sup>,
   Jitendra Malik<sup>3</sup>,
   Jianfei Yang<sup>1,†</sup>
@@ -40,16 +41,16 @@
 <p align="center">
   <sup>1</sup>Nanyang Technological University,
   <sup>2</sup>Stanford University,
-  <sup>3</sup>University of California, Berkeley,
-  <sup>4</sup>Harvard University,<br>
-  <sup>5</sup>KTH Royal Institute of Technology,
-  <sup>6</sup>ETH Zurich,
-  <sup>7</sup>Massachusetts Institute of Technology,<br>
-  <sup>8</sup>Imperial College London,
-  <sup>9</sup>The University of Tokyo,
-  <sup>10</sup>Technical University of Darmstadt,<br>
-  <sup>11</sup>National University of Singapore,
-  <sup>12</sup>Georgia Institute of Technology<br>
+  <sup>3</sup>University of California, Berkeley,<br>
+  <sup>4</sup>Massachusetts Institute of Technology,
+  <sup>5</sup>National University of Singapore,
+  <sup>6</sup>Georgia Institute of Technology,<br>
+  <sup>7</sup>The University of Tokyo,
+  <sup>8</sup>ETH Zurich,
+  <sup>9</sup>Harvard University,
+  <sup>10</sup>Imperial College London,<br>
+  <sup>11</sup>KTH Royal Institute of Technology,
+  <sup>12</sup>Technical University of Darmstadt<br>
   <sup>*</sup>Equal Contribution,
   <sup>‡</sup>Project Lead,
   <sup>†</sup>Corresponding Author
