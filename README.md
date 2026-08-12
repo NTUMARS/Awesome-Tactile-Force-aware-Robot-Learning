@@ -497,14 +497,20 @@ Tactile- and Force-aware Robot Learning**. Papers are grouped by each method's *
   `Low-level Controller:` Position  
   [![arXiv](https://img.shields.io/badge/arXiv-2405.01402-b31b1b.svg)](https://arxiv.org/abs/2405.01402)
 
+## Citations
 
+If you find this repository useful, please consider citing the **original papers** listed above and/or citing this collection:
 
-
-
-
-
-
-
-
+```bibtex
+@misc{shan2026learningphysicalinteraction,
+  title         = {Learning Physical Interaction: A Survey of Tactile- and Force-aware Robot Learning},
+  author        = {Shilin Shan and Chuhao Zhou and Ruize Wang and Xinyan Chen and Xiangyu Chen and Xinyu Zhou and Boyu Ma and Iris Yuxuan Hu and Jingliang Li and Celeste Yuxuan Hu and Geng Li and Guohao Chen and Tianrui Zhu and Zhe Li and Yanjie Ze and Haoran Geng and Zhiyang Dou and Jianxin Bi and Yuejiang Liu and Jianshu Zhou and Jiachen Li and Paul Liang and Tatsuya Harada and Robert Katzschmann and Harold Soh and Na Li and Edward Johns and Danica Kragic and Jan Peters and Wojciech Matusik and Masayoshi Tomizuka and Jitendra Malik and Jianfei Yang},
+  year          = {2026},
+  eprint        = {2608.07558},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2608.07558}
+}
+```
 
 
